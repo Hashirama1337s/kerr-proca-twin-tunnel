@@ -3,7 +3,7 @@ message: "If you use this result, these data or these tools, please cite them as
 title: "The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling exponentials spaced by the Hawking temperature"
 authors:
   - name: "Moki & Julio"
-version: "1.0"
+version: "1.0.1"
 date-released: "2026-12-08"
 doi: "10.5281/zenodo.24983124"
 license: CC-BY-4.0
