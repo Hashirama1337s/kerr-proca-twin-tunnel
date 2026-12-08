@@ -1,6 +1,6 @@
 # The twin tunnel: how fast a dark-photon cloud leaks into a spinning black hole
 
-**For the S = +1 massive-vector (Proca) quasi-bound mode of a Kerr black hole with spin a = 0.9, at large azimuthal number m near the superradiant threshold, the width is the difference of two tunnelling exponentials with the same constant and opposite sign, whose actions are predicted to differ by exactly the horizon Boltzmann exponent $`|\omega - m\Omega_H|/T_H`$ (measured: within 1.63e-4), predicted uniformly on both sides of threshold and tested at δ = ±1/50 (mΔA ≥ 2.07; the linear crossover was not sampled). We measured this at finite m (high precision, not certified), replicated it with a blind second solver, and converted it to the physical growth and decay rate.**
+**A cloud of dark photons around a spinning black hole leaks through two tunnels, not one: the second, one extra lap around the horizon, is predicted to be weaker by exactly the black hole's Hawking-temperature factor and to subtract from the first. Sealed before computing and measured at spin 0.9 on both sides of the threshold where the cloud flips from leaking to growing (high precision, not certified), the second tunnel's weight came out at -1 and the gap matched the Hawking value to 0.02%; a blind second solver agrees.**
 
 [![DOI 10.5281/zenodo.24983124](brand/doi.svg)](https://doi.org/10.5281/zenodo.24983124) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
@@ -10,20 +10,45 @@ Moki & Julio · 2026 · v1.0.1
 
 ## In plain words
 
-A spinning black hole can hold a cloud of a hypothetical very light particle, a "dark photon", the way an atom holds
-an electron. The cloud leaks through a barrier into the hole. If the cloud's waves turn more slowly than the hole
-spins, the leak runs backwards: the cloud steals spin and grows. Exactly at the threshold, nothing flows.
+**The question.** A spinning black hole can hold a cloud of a hypothetical very light particle, a "dark photon", the
+way an atom holds an electron. The cloud is not perfectly trapped: it leaks through a barrier into the hole. If the
+cloud's waves turn more slowly than the hole spins, the leak runs backwards and the cloud steals spin and grows.
+Exactly at the threshold between the two, nothing flows. So: how fast does a big cloud leak, or grow, near that
+threshold?
 
-How big is the leak for a large cloud near that threshold? It is one tunnelling factor minus a second, weaker one.
-The second path is the same tunnel with one extra loop around the horizon, and that loop costs exactly a Boltzmann
-factor at the black hole's Hawking temperature: absorption minus re-emission, like a hot body in balance, read off a
-classical wave equation. Both terms carry the same constant with opposite signs, and the formula runs straight through
-the threshold where the leak changes sign.
+**The analogy.** Think of a revolving door into a warm shop. People are pushed in from the street, but the warm shop
+also pushes some of them back out through the same door. What you count at the door is *in minus out*, and how many
+come back out is set by how warm the shop is. A black hole behaves like that warm shop: its warmth is its Hawking
+temperature. The leak is one tunnel into the hole (in) minus the same tunnel taken with one extra lap around the
+horizon (out), and that extra lap costs exactly the hole's temperature factor. Walk with the door faster than it turns
+and more goes in; slower, and more comes out: that is the threshold where the cloud flips from leaking to growing.
 
-The thermal factor itself is known, and for a scalar cloud the two-term sinh form is known too. What is new here is
-the two-tunnel form for the vector cloud at large m, with its absolute constant, checked at finite m (the constant to
-about five digits, the weight of the second term to about three), plus a series check at A_- and, at one detuning, a
-ratio test consistent with a second singularity at A_+.
+**The surprise.** The textbook answer for heavy clouds is a single tunnelling factor (Zouros and Eardley, 1979). The
+full answer is two factors with equal and opposite weight, and the gap between them is a *thermal* number, the Hawking
+factor, appearing in a purely classical wave calculation with no quantum physics put in.
+
+**What nobody knew.** The thermal factor itself is classical physics of horizons, and for the simpler scalar cloud the
+two-term form was found in 2019 (Eperon, Ganchev and Santos). For the vector cloud (the dark photon) at large m, the
+two-tunnel law with its absolute constant, holding on both sides of the threshold, had not been written down or
+measured, as far as our dated search found.
+
+**Where we are.** We wrote the law and its pass bands down and sealed them before computing anything, then measured at
+spin 0.9 on both sides of the threshold (high precision, not certified). The second tunnel's weight came out at -1 (to
+about three digits), the constant at the predicted value (to about five), and the gap at the Hawking value to 0.02%.
+A blind second solver, written separately, agreed to better than one part in 10^42, and the result converts to the
+physical growth and decay rate. The misses stay on the record: the test exactly at the threshold gave no stable
+answer, a third series point gave no answer, and one test was voided by a bug in our own scoring script, then redone.
+It is one spin and two tested points, not a proof.
+
+**Why it matters.** Clouds like this are one of the ways astronomers hunt for new light particles: a cloud that grows
+spins a black hole down and hums in gravitational waves. Those searches need the growth rate right through the
+threshold, and here it comes as one closed formula with a thermal fingerprint you can read off the horizon.
+
+**Magic-trick line.** A black hole's temperature, a quantum idea, shows up as the exact gap between two classical
+tunnels, and the second tunnel subtracts with weight -1.
+
+**Ceiling line.** One spin, one mode, two tested points; the crossover right at threshold and the other polarisations
+are open. If you want to build on this: rerun `scripts/reproduce.py`, then point the finite-m solver at a second spin.
 
 ![What is left of log Q after its smooth part, against the weight -1 and +1 twin curves](figures/twin_tunnel.svg)
 
@@ -76,6 +101,8 @@ TL3 fits are conditional: s and a0 are fitted with A_± fixed at the prediction 
   human expert.
 
 ## Scorecard
+
+![Scorecard: of eight sealed tests, five held, two failed and one was void](SCORECARD.svg)
 
 Every pre-registered test in this line, failures included, is in [SCORECARD.md](SCORECARD.md): TL1 FAILED (as sealed; post-verdict
 reading: no stable answer at exact threshold), TL2 HOLD, TL2a FAILED (its sealed third point gave no supported answer), TL3 HOLD, TL3B HOLD, TL4 VOID (scorer
