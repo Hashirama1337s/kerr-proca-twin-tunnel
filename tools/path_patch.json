@@ -1,0 +1,104 @@
+{
+ "note": "Reversible lab-path substitution; see PATCHES.md. Original strings are hex-encoded (encoded, not hidden); they are lab folder names only.",
+ "table": [
+  {
+   "id": "R1",
+   "original_hex": "443a2f5f4c4956452f54554e4e454c2d4c41444445522d323032362d31322d3037",
+   "placeholder": "<LAB>",
+   "what": "lab project folder of this lane"
+  },
+  {
+   "id": "R2",
+   "original_hex": "443a2f5f4c4956452f544c332d424c494e442d323032362d31322d3038",
+   "placeholder": "<BLIND>",
+   "what": "folder of the blind second implementation"
+  },
+  {
+   "id": "R3",
+   "original_hex": "443a2f5f4c4956452f504f434b45544c41422f6c61622f746f6f6c732f6d656d6361702e7079",
+   "placeholder": "<MEMCAP>",
+   "what": "the lab's memory-cap launcher"
+  },
+  {
+   "id": "R4",
+   "original_hex": "443a2f5f4c4956452f4441524b50484f544f4e",
+   "placeholder": "<ENGINE-LANE>",
+   "what": "earlier lab lane holding the series engine"
+  },
+  {
+   "id": "R5",
+   "original_hex": "443a2f5f4c4956452f4e4f424f44592d454c53452d",
+   "placeholder": "<MENU>",
+   "what": "lab menu folder name prefix"
+  }
+ ],
+ "files": {
+  "data/tl1/BAR-TL1.md": {
+   "original_sha256": "46e2cb817729bd1a4730fad5fcc98a0207008502dea4b91d2bb860b9277d7254",
+   "patched_sha256": "7ce180a40ff90fc04cdbcbe5ee1ff9568da8ef22ccf462633ad1d9975b76fde4",
+   "entries": {
+    "R4": 4,
+    "R5": 2
+   }
+  },
+  "data/tl2/BAR-TL2.md": {
+   "original_sha256": "bd3af75c8c1c3aa3b80c2d825d766504d55e046d83b70433b9108c09de016697",
+   "patched_sha256": "0703064cbb1b8e8bc43886d8eb34d75de8177c1f001534c179f8ec71f16ea808",
+   "entries": {
+    "R3": 2,
+    "R4": 1
+   }
+  },
+  "data/tl3b/BAR-TL3B.md": {
+   "original_sha256": "be034b2e64156153891afcc4841cb49e41296964c22163408e6f26cd409927ff",
+   "patched_sha256": "a84e9939dfd458693855709cda3613588c758df9ec6e2d536825223a2462f166",
+   "entries": {
+    "R2": 1
+   }
+  },
+  "data/tl4/BAR-TL4.md": {
+   "original_sha256": "8dd7a6445e6ff56fa591efa268218495d617bfede4974eb66424d4f8aafde3db",
+   "patched_sha256": "651d5fb94ceb062e1979f975f7b5216dcd5d4ef4a0a01243860b59a1b3b2f8ae",
+   "entries": {
+    "R2": 2,
+    "R4": 1
+   }
+  },
+  "data/tl5/BAR-TL5.md": {
+   "original_sha256": "74823e4dcef39d32d5fbe04101e5b49c932375e8eed2a23e6408311e9a383bda",
+   "patched_sha256": "ba2858231a72a065e7b49c28274cf6d86343c3de28f4177bb2d4671a9c61cf84",
+   "entries": {
+    "R3": 3,
+    "R4": 1
+   }
+  },
+  "scripts/tl3/verdict_tl3.py": {
+   "original_sha256": "83ac546d63e4fa611887f34429730412238d83bd491d4fd6066742e32bcd917f",
+   "patched_sha256": "c8d85c03e9f29c1388167257187c6fd49d0408311c647479f97e6df4a2c28f96",
+   "entries": {
+    "R1": 1
+   }
+  },
+  "scripts/tl3b/compare_tl3b.py": {
+   "original_sha256": "1987646a7d197984e8d5f29d5d08331179644dc2dac7f925861e265735284bfd",
+   "patched_sha256": "f2f21b9d26e826af185ad01c7b80a3e6dd51e3d8c61004a6afa5bf28208ac711",
+   "entries": {
+    "R1": 1
+   }
+  },
+  "scripts/tl4/verdict_tl4.py": {
+   "original_sha256": "b3067059ab172f57768ce989c50ab431d17c1f5226676d36a40eeea43047d2e3",
+   "patched_sha256": "249dcd9c04e43874856147d1a85c6281c4f17b3fe9d6eec8aaf51fbdb3430a60",
+   "entries": {
+    "R1": 1
+   }
+  },
+  "scripts/tl5/verdict_tl5.py": {
+   "original_sha256": "b40ff05714969b0e626ebf9bc6c1c50f94bbc3aab081c0b9072c80af00e98e08",
+   "patched_sha256": "9278ade4193de46b18ee16c59d845e84defe8e55daba047bf7191ef23d6684e5",
+   "entries": {
+    "R1": 1
+   }
+  }
+ }
+}

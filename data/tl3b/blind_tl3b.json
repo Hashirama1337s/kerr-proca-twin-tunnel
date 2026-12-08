@@ -1,0 +1,42 @@
+{
+ "points": [
+  {
+   "delta": "-1/50",
+   "m": 12,
+   "g_re": "0.321547133286764643548231253196141924751538357955804824732833959151545919986252",
+   "g_im": "-2.59504515061831488777493603368968765404415148585226e-29",
+   "converged": true,
+   "nodes": 0,
+   "digits_im": 51
+  },
+  {
+   "delta": "-1/50",
+   "m": 20,
+   "g_re": "0.32369804898400927188077855885156113914664545906166632136719801414512900017150152",
+   "g_im": "-1.996570423062861408863766542880583917924462747691290819281872068272e-43",
+   "converged": true,
+   "nodes": 0,
+   "digits_im": 67
+  },
+  {
+   "delta": "-1/50",
+   "m": 32,
+   "g_re": "0.32511540832443591687921822668536183734353435458051254225316466166513455681101721",
+   "g_im": "-1.2147956652982861781057818222829399665059599124742405293652207654543535788289780893832e-64",
+   "converged": true,
+   "nodes": 0,
+   "digits_im": 86
+  },
+  {
+   "delta": "1/50",
+   "m": 16,
+   "g_re": "0.33796487196100344694266067586990933020861114584257640537239460499335405366839696",
+   "g_im": "9.5714584758572141130718800634839724922982727454297247710434786066905913956425e-34",
+   "converged": true,
+   "nodes": 0,
+   "digits_im": 77
+  }
+ ],
+ "method": "FKKS/Dolan separated Proca equations (Dolan arXiv:1806.01604 eqs. 11a,11b,12), M=1, a=9/10, S=+1, l=m, real omega = m Omega_H (1+delta), complex mu = g m. Radial: Leaver-type series R=(r-r+)^p (r-r-)^(chi-p) e^(-k r) sum b_n x^n, x=(r-r+)/(r-r-), p=-iK_r(r+)/(r+-r-) (ingoing), k=sqrt(mu^2-omega^2), chi=(2omega^2-mu^2)/k; 5-term recurrence solved by backward Gaussian elimination (generalized continued fraction); eigencondition = product of the first K=200 (check 400) eliminated pivots (removes a near-coincident pole that hides tunnelling-suppressed roots). Angular: even-parity series about the equator S=(1-u^2)^(m/2) sum t_n u^(2n), minimal-solution condition at u=1 (backward elimination), nu solved at each complex mu (nested secant). mpmath; runs at two precisions (dps 80/110, 110/140, 150/190, 110/140) and two truncation depths (NR 1500..10000, NA 150..450); digits_im = min pairwise agreement minus 1. Branch: radial nodes of the series-reconstructed R(r) (ODE residual < 1e-10 over the scanned range, |R| decayed > 1e-20 below its peak), real-axis root map shows 0,1,2,3-node roots in decreasing g; angular nodes 0; nu > 0.",
+ "calibration": "Dolan 1806.01604 Table I S=+1, n=0, m=1, a=0.99, M mu=0.4 (real mu, complex omega), same code (roles swapped): omega = 0.39606599000359780639 + 2.5652015534444e-10 i, nu = 0.21767207744688580054 - 3.3675736351986e-11 i (dps 50, NR 3200; dps 40, NR 1600 agrees to 1e-19 in Re omega, 11 digits in Im omega). Printed: omega = 0.39606600 + 2.565202e-10 i, nu = 0.21767208 - 3.367574e-11 i. Im omega, Re nu and Im nu agree with all printed digits; Re omega differs by 1 unit in the 8th decimal (0.39606599|0 vs 0.39606600). Both angular expansions (about u=-1 and about the equator) give identical omega, nu to 25 digits."
+}

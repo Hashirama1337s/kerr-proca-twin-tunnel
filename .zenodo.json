@@ -1,0 +1,39 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling exponentials spaced by the Hawking temperature",
+  "creators": [
+    {
+      "name": "Moki & Julio"
+    }
+  ],
+  "description": "<p><strong>The question.</strong> A spinning black hole can hold a cloud of a very light vector particle (a dark photon) that slowly leaks into the hole, or, below a threshold, grows by taking the hole's spin. How big is the leak for a large cloud near that threshold?</p><p><strong>The result.</strong> For the S = +1 Proca quasi-bound mode of Kerr with spin a = 0.9, at large azimuthal number m near the superradiant threshold, the width is the difference of two tunnelling exponentials with the same constant and opposite sign, whose actions are predicted to differ by exactly the horizon Boltzmann exponent |omega - m Omega_H|/T_H, uniformly through threshold; tested at delta = +-1/50 (the linear crossover was not sampled). Measured at finite m (m = 6 to 128; high precision, not certified), all sealed bands pass; in conditional fits the second exponential has weight -1 (fit-variant spread 8.22e-4), the absolute constant is the predicted one (spread 2.09e-5), and the spacing is within 1.63e-4 of the Hawking value. A blind second solver agrees to 2.25e-43 relative, and the conversion to the physical growth and decay rate holds with its predicted 1/m term. The off-threshold Borel singularity of the 1/m series sits at the first tunnelling action with exponent -1/2 and the predicted absolute constant, and at one detuning the ratio of the jump between its lateral Borel sums to the width matches coth(m dA/2) at m = 8, 9, 10 (a sum where the width has a difference), consistent with a second singularity at A_+.</p><p><strong>Known and new.</strong> The horizon detailed-balance factor is classical (Bekenstein-Meisels; Damour-Ruffini; Maldacena-Strominger; Bredberg-Hartman-Song-Strominger), and for the massive scalar the sinh form of a large-angular-number width, which is already two exponentials split by the Boltzmann exponent, is due to Eperon-Ganchev-Santos. New here: the Proca field with mass growing in proportion to m, the WKB-action form with its absolute constant checked on both sides of threshold, and the Borel location and large-order constant of its series.</p><p><strong>Checks.</strong> Every test was pre-registered before its data; the scorecard lists two FAILED tests and one VOID test (a scorer precision bug, re-scored by a disclosed amendment) beside the five that held. Hostile internal referee rounds and one blind second implementation; not yet reviewed by a human expert. Limits: one spin, one mode, finite m; no interval certification and no proof of the law.</p><p><strong>Open doors.</strong> Test whether the Borel jump of the series, which carries the twin exponential with weight +1 at one detuning and m = 8 to 10, keeps the coth ratio at other detunings and larger m. Find whether the weight -1 is universal across polarisations while the constant changes. Join the scalar large-angular-number law to this regime. Find whether a black hole in de Sitter space gives one absorb-minus-re-emit pair per horizon.</p><p><strong>Reproduce.</strong> python scripts/reproduce.py re-scores every sealed test from the shipped data and compares each output with the shipped file.</p><p>Prepared with AI assistance; what was checked, and by what, is stated above.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0",
+  "language": "eng",
+  "keywords": [
+    "Kerr black hole",
+    "Proca field",
+    "dark photon",
+    "superradiance",
+    "quasi-bound states",
+    "tunnelling",
+    "Hawking temperature",
+    "detailed balance",
+    "WKB",
+    "Borel singularity",
+    "resurgence",
+    "pre-registered tests"
+  ],
+  "related_identifiers": [
+    {"relation": "references", "identifier": "arXiv:hep-th/9702015", "scheme": "arxiv"},
+    {"relation": "references", "identifier": "arXiv:0907.3477", "scheme": "arxiv"},
+    {"relation": "references", "identifier": "arXiv:1906.11257", "scheme": "arxiv"},
+    {"relation": "references", "identifier": "arXiv:1004.3558", "scheme": "arxiv"},
+    {"relation": "references", "identifier": "arXiv:1609.07146", "scheme": "arxiv"},
+    {"relation": "references", "identifier": "arXiv:1804.00030", "scheme": "arxiv"},
+    {"relation": "references", "identifier": "arXiv:1806.01604", "scheme": "arxiv"},
+    {"relation": "references", "identifier": "10.1016/0003-4916(79)90237-9", "scheme": "doi"}
+  ]
+}

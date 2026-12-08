@@ -1,0 +1,4 @@
+a 9 / 10 delta 1 / 50 K 40 resid 3.4698e-58 N 270 time 5911.8
+all real: True
+written tl5/coeffs/ser_a090_d1o50_K40.json
+memcap: exit 0, peak 0.16 GB of 6.00 GB cap

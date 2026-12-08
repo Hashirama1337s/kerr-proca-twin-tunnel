@@ -1,0 +1,239 @@
+{
+ "Omega_H": "0.313394503137",
+ "T_H": "0.0241571556437",
+ "arms": {
+  "W4": {
+   "A_minus": "0.372127981775",
+   "A_plus": "3.61541651043",
+   "C_prime": "4.64947596027661e-6",
+   "a0": "0.99999992",
+   "a0_spread": "2.03e-6",
+   "dA_pred": "3.24328852866",
+   "delta": "1/4",
+   "m_max": 128,
+   "m_min": 56,
+   "n_m": 10,
+   "sqrt_Aplus_over_Aminus": "3.117",
+   "status": "PASS",
+   "twin_over_first_at_m_max": "5.088e-181",
+   "twin_over_first_at_m_min": "1.323e-79"
+  },
+  "W5": {
+   "A_minus": "1.04749672704",
+   "A_plus": "3.64212754996",
+   "C_prime": "1.79282353602336e-6",
+   "a0": "0.99999919",
+   "a0_spread": "9.58e-6",
+   "dA_pred": "2.59463082292",
+   "delta": "1/5",
+   "m_max": 48,
+   "m_min": 20,
+   "n_m": 10,
+   "sqrt_Aplus_over_Aminus": "1.8647",
+   "status": "PASS",
+   "twin_over_first_at_m_max": "8.165e-55",
+   "twin_over_first_at_m_min": "2.906e-23"
+  },
+  "Xm": {
+   "A_minus": "4.06212297057",
+   "A_plus": "4.32158605286",
+   "C_prime": "2.41207582459625e-7",
+   "a0": "0.99999974",
+   "a0_spread": "1.82e-5",
+   "dA_fit": "0.25950232",
+   "dA_pred": "0.259463082292",
+   "dA_rel": "0.000151",
+   "delta": "-1/50",
+   "m_max": 48,
+   "m_min": 8,
+   "n_m": 15,
+   "s": "-0.999992",
+   "s_spread": "0.000723",
+   "sqrt_Aplus_over_Aminus": "1.0314",
+   "status": "PASS",
+   "twin_over_first_at_m_max": "3.901e-6",
+   "twin_over_first_at_m_min": "0.1255"
+  },
+  "Xp": {
+   "A_minus": "3.7044005299",
+   "A_plus": "3.96386361219",
+   "C_prime": "3.28431823289016e-7",
+   "a0": "0.99999959",
+   "a0_spread": "2.09e-5",
+   "dA_fit": "0.25950545",
+   "dA_pred": "0.259463082292",
+   "dA_rel": "0.000163",
+   "delta": "1/50",
+   "m_max": 48,
+   "m_min": 8,
+   "n_m": 15,
+   "s": "-0.999991",
+   "s_spread": "0.000822",
+   "sqrt_Aplus_over_Aminus": "1.0344",
+   "status": "PASS",
+   "twin_over_first_at_m_max": "3.901e-6",
+   "twin_over_first_at_m_min": "0.1255"
+  },
+  "Y": {
+   "A_minus": "3.24702251416",
+   "A_plus": "3.89568021989",
+   "C_prime": "4.16171072144285e-7",
+   "a0": "0.99999835",
+   "a0_spread": "5.38e-5",
+   "dA_fit": "0.64561599",
+   "dA_pred": "0.648657705731",
+   "dA_rel": "-0.00469",
+   "delta": "1/20",
+   "m_max": 32,
+   "m_min": 6,
+   "n_m": 12,
+   "s": "-1.0006",
+   "s_spread": "0.016",
+   "sqrt_Aplus_over_Aminus": "1.0953",
+   "status": "PASS",
+   "twin_over_first_at_m_max": "9.668e-10",
+   "twin_over_first_at_m_min": "0.02041"
+  }
+ },
+ "blind": {
+  "max_rel_im": "2.25e-43",
+  "min_rel_im": "4.17e-44",
+  "overall": "HOLD",
+  "points": 4
+ },
+ "borel": {
+  "S_minus_a090_d1o4": "9.02818183749e-7",
+  "complex_pair_vs_A_plus": {
+   "1/4": {
+    "A_plus": "3.615",
+    "S_minus": "9.02818183749e-7",
+    "complex_pair_abs_constant": "17901.123",
+    "complex_pair_abs_location": "4.028"
+   },
+   "1/50": {
+    "A_plus": "3.964",
+    "S_minus": "2.01212208288e-7",
+    "complex_pair_abs_constant": "3987.3996",
+    "complex_pair_abs_location": "4.868"
+   }
+  },
+  "overall": "HOLD",
+  "runs": {
+   "prim1": {
+    "A_meas": "0.372167163253",
+    "A_pred": "0.372127981775",
+    "A_rel_dist": "0.0001053",
+    "M_R2": "0.99997387",
+    "M_R3": "1.0000195",
+    "a": "9/10",
+    "beta_borel": "-0.47426",
+    "beta_ratio": [
+     "-0.51001",
+     "-0.49499"
+    ],
+    "delta": "1/4"
+   },
+   "prim2": {
+    "A_meas": "0.572896752489",
+    "A_pred": "0.572790923372",
+    "A_rel_dist": "0.0001848",
+    "M_R2": "1.0000192",
+    "M_R3": "1.0000299",
+    "a": "19/20",
+    "beta_borel": "-0.46168",
+    "beta_ratio": [
+     "-0.49699",
+     "-0.4863"
+    ],
+    "delta": "3/20"
+   }
+  }
+ },
+ "borel_jump": {
+  "outcome": "PASS",
+  "per_m": {
+   "10": {
+    "R_median": "0.85059425",
+    "gating": true,
+    "n_ok": 36,
+    "s_IQR": "0.702",
+    "s_median": "1.177",
+    "supported": true,
+    "tanh_pred": "0.86103046"
+   },
+   "12": {
+    "R_median": "0.86181576",
+    "gating": false,
+    "n_ok": 36,
+    "s_IQR": "2.97",
+    "s_median": "2.447",
+    "supported": false,
+    "tanh_pred": "0.91489701"
+   },
+   "8": {
+    "R_median": "0.78996272",
+    "gating": true,
+    "n_ok": 36,
+    "s_IQR": "0.219",
+    "s_median": "0.8532",
+    "supported": true,
+    "tanh_pred": "0.77703855"
+   },
+   "9": {
+    "R_median": "0.82204893",
+    "gating": true,
+    "n_ok": 36,
+    "s_IQR": "0.177",
+    "s_median": "1.02",
+    "supported": true,
+    "tanh_pred": "0.82349607"
+   }
+  },
+  "pooled_s_B_median": "1.018"
+ },
+ "kappa_H": "0.151783885404",
+ "kerr_a": "9/10",
+ "physical_rate": {
+  "arms": {
+   "Xm": {
+    "c1_median": "1.0449593",
+    "d1_pred": "1.076549",
+    "dev_P2_max": "1.9e-6",
+    "dev_P2_min": "4.93e-13",
+    "local_slope_c0p": "1.2615773852",
+    "m_grid": [
+     8,
+     12,
+     16,
+     24,
+     32
+    ],
+    "r0_median": "1.000526696",
+    "secant_vs_local_slope_rel": "0.0161",
+    "status": "PASS"
+   },
+   "Xp": {
+    "c1_median": "1.2100253",
+    "d1_pred": "1.241549",
+    "dev_P2_max": "2.73e-6",
+    "dev_P2_min": "6.97e-13",
+    "local_slope_c0p": "1.3034241691",
+    "m_grid": [
+     8,
+     12,
+     16,
+     24,
+     32
+    ],
+    "r0_median": "1.000531232",
+    "secant_vs_local_slope_rel": "0.0165",
+    "status": "PASS"
+   }
+  },
+  "printed_threshold_secant": "1.2818766",
+  "verdict": "PASS"
+ },
+ "r_plus": "1.435889894354067355223698198386",
+ "tested_m_dA_min": "2.0757",
+ "tl3_overall": "HOLD"
+}

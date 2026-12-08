@@ -1,0 +1,17 @@
+# CITED-WORKS: one row per outside work this paper cites. Tab-separated: id <TAB> object <TAB> aliases <TAB> locator.
+# id = arXiv id or DOI; object = what that work did, in plain words, naming the object (e.g. 'certified Ricci-flat metric on the Fermat quartic K3'); aliases = other names, | separated.
+# Seeded by `lab.py cites-seed`, then rewritten by hand; old-style arXiv ids and the DOI added by hand.
+1004.3558	WKB superradiance rate of heavy scalar clouds on Kerr as one tunnelling exponential with linear prefactor (m Omega_H - omega) e^{-2I}	Arvanitaki-Dubovsky|string axiverse|superradiance rate	paper.md:302 (eq. 25, App. A)
+0907.3477	Kerr absorption probability with the sinh[(omega - m Omega_H)/2T_H] detailed-balance factor, negative in the superradiant regime	Kerr/CFT superradiance|Boltzmann factor|absorption cross-section	paper.md:304 (eq. 1.2)
+gr-qc/9803033	review of black-hole superradiance; amplification as the classical counterpart of stimulated emission (Einstein A and B argument)	Bekenstein-Schiffer|many faces of superradiance|Bekenstein-Meisels A and B coefficients	paper.md:305
+1806.01604	numerical spectrum of Proca quasi-bound states on Kerr (growth rates, polarisations S = -1, 0, +1)	Proca instability|dark photon superradiance|Dolan table	paper.md:306
+1906.11257	massive-scalar quasi-bound growth rate on Kerr at large angular number l with a sinh factor whose sign flips at superradiant onset	EGS|eikonal superradiance|weak cosmic censorship	paper.md:308 (eq. 6b)
+1804.00030	separation of the Proca equation on Kerr (FKKS ansatz) and its quasinormal modes	FKKS|Proca separability|massive vector Kerr	paper.md:309
+1609.07146	near-extremal Kerr-Newman charged scalar quasi-bound rate near the critical frequency, single exponential with linear prefactor	Hod|eikonal large-mass superradiance	paper.md:310 (eq. 52)
+2609.10880	Kerr quasi-bound states by high-order WKB plus Gamow tunnelling; method does not describe the decay-to-growth transition	Konoplya-Stuchlik-Zhidenko|Gamow width|quasi-bound WKB	paper.md:311
+1206.6272	lectures: large-order growth of perturbation series encodes instanton action and Stokes constant (Bender-Wu mechanism)	resurgence|large order behaviour|Stokes constant	paper.md:312
+hep-th/9702015	rotating black hole emission rate equals absorption cross-section over (e^{(omega - m Omega)/T_H} - 1); detailed balance	Maldacena-Strominger|universal low-energy dynamics|greybody factor	paper.md:313 (Sec. 2.9)
+1106.4153	review of tunnelling derivations of Hawking radiation; horizon pole gives exp[-beta(omega - Omega_H J)] on Kerr (Damour-Ruffini)	Vanzo-Acquaviva-Di Criscienzo|tunnelling method|Damour-Ruffini	paper.md:314 (eqs. 2.84-2.85)
+10.1016/0003-4916(79)90237-9	JWKB growth rate of heavy massive-scalar clouds on Kerr, superradiant side, one tunnelling exponential times a normalisation integral	Zouros-Eardley|JWKB superradiant instability	paper.md:315 (Sec. IV, eq. 41)
+10.1103/PhysRevD.15.2775	Einstein A and B coefficients for a black hole: superradiance as stimulated emission (not opened by us; as reported in gr-qc/9803033)	Bekenstein-Meisels|A and B coefficients	paper.md:303
+10.1103/PhysRevD.14.332	horizon analytic continuation giving the thermal factor of black-hole emission (not opened by us; as reported in 1106.4153)	Damour-Ruffini|Damour-Ruffini method	paper.md:307

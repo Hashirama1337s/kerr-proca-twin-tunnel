@@ -1,0 +1,4 @@
+a 9 / 10 delta 1 / 50 K 24 resid 2.3777e-137 N 174 time 528.4
+all real: True
+written tl5/coeffs/ref_a090_d1o50_K24_d170.json
+memcap: exit 0, peak 0.05 GB of 4.00 GB cap

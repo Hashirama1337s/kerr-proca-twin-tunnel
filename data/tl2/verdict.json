@@ -1,0 +1,654 @@
+{
+ "bar": "BAR-TL2",
+ "seal": "781866276d",
+ "instrument_params": {
+  "DPS": 110,
+  "BL_GRID": [
+   -8,
+   -7,
+   -6,
+   -5,
+   -4,
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2
+  ],
+  "K0": 18,
+  "STAB_ORDER": "0.003",
+  "MIN_ORDER_FRAC": "0.6",
+  "FROISSART_RES": "0.05",
+  "ZERO_MATCH": "0.0001",
+  "POS_TOL_BL": "0.005",
+  "RES_STEP_TOL": "0.3",
+  "MIN_CHAIN": 3,
+  "KMIN_RATIO": 8,
+  "RATIO_AGREE": "0.05",
+  "REAL_IM_TOL": "0.015"
+ },
+ "runs": {
+  "prim1": {
+   "a": "9/10",
+   "delta": "1/4",
+   "role": "primary",
+   "file": "tl2/coeffs/ser_a090_d1o4_K40.json",
+   "A_pred": "0.372127981775294842478491578365",
+   "prov": {
+    "resid": "8.6525e-10",
+    "leading_order_rel_err": [
+     "7.78e-33",
+     "5.15e-34"
+    ],
+    "precision_control_max_rel_dev_k0_24": "1.42e-98",
+    "precision_control_limit": "1.0e-60"
+   },
+   "discrimination_rel_dist": {
+    "A_plus": "8.716",
+    "A_minus_minus_4pi_varpi": "8.716",
+    "one_way_A_over_2": "0.5",
+    "angular_pair_At": "11.48",
+    "inner_zero_pair_A0": "8.691"
+   },
+   "instrument": {
+    "borel": {
+     "status": "supported answer",
+     "n_stable": 16,
+     "answer": {
+      "z": "0.372167163254",
+      "beta": "-0.474258",
+      "bL": [
+       -4,
+       -3,
+       -2,
+       -1,
+       0
+      ]
+     },
+     "supported": [
+      {
+       "z": "0.372167163254",
+       "beta": "-0.474258",
+       "bL": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0
+       ],
+       "residues": [
+        "-4.54168633935",
+        "-3.47562177938",
+        "-2.52574164021",
+        "-1.4923545374",
+        "-0.723374428225"
+       ],
+       "pos_spread": "0.000879",
+       "beta_spread": "0.248"
+      }
+     ],
+     "rejected": [
+      {
+       "z": "0.300668110859+0.117235923478i",
+       "res": "1.00018302879+0.002668575703i",
+       "bL": -8,
+       "why": "zero of B (matched by a root of B's own Pade numerator)"
+      },
+      {
+       "z": "0.323634273699+0.10598105757i",
+       "res": "1.00050242151+0.00182918086575i",
+       "bL": -7,
+       "why": "zero of B (matched by a root of B's own Pade numerator)"
+      },
+      {
+       "z": "0.344716483468+0.0930989893881i",
+       "res": "1.00014903359+0.000447788323277i",
+       "bL": -6,
+       "why": "zero of B (matched by a root of B's own Pade numerator)"
+      },
+      {
+       "z": "0.37199168431",
+       "res": "-5.238298571",
+       "bL": -5,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "0.363738594775+0.0783939392242i",
+       "res": "0.997823146848+0.0224711204631i",
+       "bL": -5,
+       "why": "zero of B (matched by a root of B's own Pade numerator)"
+      },
+      {
+       "z": "0.380325540203+0.0615251304383i",
+       "res": "1.00060277977-0.00594574824759i",
+       "bL": -4,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "0.393962682654+0.0419982883416i",
+       "res": "1.00294006017+0.0141761614935i",
+       "bL": -3,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "0.385319964875",
+       "res": "-0.199132269669",
+       "bL": 0,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "0.410582824315",
+       "res": "-0.0905043369473",
+       "bL": 0,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "0.373871012659",
+       "res": "-0.34687864108",
+       "bL": 1,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "0.387916855922",
+       "res": "-0.307050694991",
+       "bL": 1,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      }
+     ]
+    },
+    "ratio": {
+     "status": "supported answer",
+     "why": null,
+     "orders": {
+      "2": {
+       "A": "0.372096312972",
+       "beta": "-0.510014"
+      },
+      "3": {
+       "A": "0.372140510278",
+       "beta": "-0.494985"
+      }
+     },
+     "S_blind_crude": "1.44024e-6"
+    },
+    "params": {
+     "DPS": 110,
+     "BL_GRID": [
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2
+     ],
+     "K0": 18,
+     "STAB_ORDER": "0.003",
+     "MIN_ORDER_FRAC": "0.6",
+     "FROISSART_RES": "0.05",
+     "ZERO_MATCH": "0.0001",
+     "POS_TOL_BL": "0.005",
+     "RES_STEP_TOL": "0.3",
+     "MIN_CHAIN": 3,
+     "KMIN_RATIO": 8,
+     "RATIO_AGREE": "0.05",
+     "REAL_IM_TOL": "0.015"
+    }
+   },
+   "P3_M_raw40": "0.87711563",
+   "P3_M_R2": "0.99997387",
+   "P3_M_R3": "1.0000195",
+   "ratio_A_rel": [
+    "-8.51e-5",
+    "3.367e-5"
+   ],
+   "ratio_beta": [
+    "-0.51001",
+    "-0.49499"
+   ],
+   "A_meas": "0.372167163253503",
+   "A_rel_dist": "0.0001053",
+   "beta_borel": "-0.47426",
+   "Im_over_A": "0.0",
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "branch": "P1-P3 pass",
+   "M_at_measured_A_R3_info": "1.01571",
+   "P4_secondary_sign": {
+    "rule": "c_k > 0 for all k >= 24",
+    "holds": true,
+    "exceptions": []
+   },
+   "sign_settles_at_k": 16,
+   "signs_c1_c40": "-+-+-+-+-+-+-+-+++++++++++++++++++++++++"
+  },
+  "prim2": {
+   "a": "19/20",
+   "delta": "3/20",
+   "role": "primary",
+   "file": "tl2/coeffs/ser_a095_d3o20_K40.json",
+   "A_pred": "0.572790923372043855360755431153",
+   "prov": {
+    "resid": "5.9974e-18",
+    "leading_order_rel_err": [
+     "4.78e-33",
+     "1.31e-33"
+    ],
+    "precision_control_max_rel_dev_k0_24": "5.92e-99",
+    "precision_control_limit": "1.0e-60"
+   },
+   "discrimination_rel_dist": {
+    "A_plus": "5.006",
+    "A_minus_minus_4pi_varpi": "5.006",
+    "one_way_A_over_2": "0.5",
+    "angular_pair_At": "7.156",
+    "inner_zero_pair_A0": "5.75"
+   },
+   "instrument": {
+    "borel": {
+     "status": "supported answer",
+     "n_stable": 14,
+     "answer": {
+      "z": "0.57289675249",
+      "beta": "-0.461679",
+      "bL": [
+       -5,
+       -4,
+       -3,
+       -2,
+       -1,
+       0
+      ]
+     },
+     "supported": [
+      {
+       "z": "0.57289675249",
+       "beta": "-0.461679",
+       "bL": [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0
+       ],
+       "residues": [
+        "-5.27611869493",
+        "-4.53832130255",
+        "-3.47750503634",
+        "-2.53873047001",
+        "-1.50871808483",
+        "-0.749162415101"
+       ],
+       "pos_spread": "0.00119",
+       "beta_spread": "0.473"
+      }
+     ],
+     "rejected": [
+      {
+       "z": "0.460882848287+0.181845999235i",
+       "res": "0.999435032351+0.000769475978383i",
+       "bL": -8,
+       "why": "zero of B (matched by a root of B's own Pade numerator)"
+      },
+      {
+       "z": "0.496428891385+0.16488630002i",
+       "res": "0.99879995704+0.000929924639974i",
+       "bL": -7,
+       "why": "zero of B (matched by a root of B's own Pade numerator)"
+      },
+      {
+       "z": "0.529119883945+0.145431359689i",
+       "res": "0.983257482882+0.0105827554108i",
+       "bL": -6,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "0.558937993947+0.123184120877i",
+       "res": "0.995576082653+0.01728265068i",
+       "bL": -5,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "0.585149830316+0.0973898746662i",
+       "res": "1.00126224909-0.00415796262402i",
+       "bL": -4,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "0.607148282606+0.0674953638153i",
+       "res": "1.00182405156+0.0133444417371i",
+       "bL": -3,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "0.575842677005",
+       "res": "-0.380531680631",
+       "bL": 1,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "0.579880000911",
+       "res": "-0.203764152308",
+       "bL": 2,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      }
+     ]
+    },
+    "ratio": {
+     "status": "supported answer",
+     "why": null,
+     "orders": {
+      "2": {
+       "A": "0.57281028152",
+       "beta": "-0.496986"
+      },
+      "3": {
+       "A": "0.57284312965",
+       "beta": "-0.486301"
+      }
+     },
+     "S_blind_crude": "1.89981e-6"
+    },
+    "params": {
+     "DPS": 110,
+     "BL_GRID": [
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2
+     ],
+     "K0": 18,
+     "STAB_ORDER": "0.003",
+     "MIN_ORDER_FRAC": "0.6",
+     "FROISSART_RES": "0.05",
+     "ZERO_MATCH": "0.0001",
+     "POS_TOL_BL": "0.005",
+     "RES_STEP_TOL": "0.3",
+     "MIN_CHAIN": 3,
+     "KMIN_RATIO": 8,
+     "RATIO_AGREE": "0.05",
+     "REAL_IM_TOL": "0.015"
+    }
+   },
+   "P3_M_raw40": "0.84192815",
+   "P3_M_R2": "1.0000192",
+   "P3_M_R3": "1.0000299",
+   "ratio_A_rel": [
+    "3.38e-5",
+    "9.114e-5"
+   ],
+   "ratio_beta": [
+    "-0.49699",
+    "-0.4863"
+   ],
+   "A_meas": "0.572896752489724",
+   "A_rel_dist": "0.0001848",
+   "beta_borel": "-0.46168",
+   "Im_over_A": "0.0",
+   "P1": true,
+   "P2": true,
+   "P3": true,
+   "branch": "P1-P3 pass",
+   "M_at_measured_A_R3_info": "1.02738",
+   "P4_secondary_sign": {
+    "rule": "c_k > 0 for all k >= 26",
+    "holds": true,
+    "exceptions": []
+   },
+   "sign_settles_at_k": 16,
+   "signs_c1_c40": "-+-+-+-+-+-+-+-+++++++++++++++++++++++++"
+  },
+  "third": {
+   "a": "9/10",
+   "delta": "1/5",
+   "role": "third",
+   "file": "tl2/coeffs/ser_a090_d1o5_K40.json",
+   "A_pred": "1.04749672703607618850537727312",
+   "third_point": "NOT RUN (file absent; no effect on the overall verdict)"
+  },
+  "N1": {
+   "a": "9/10",
+   "delta": "0",
+   "role": "null",
+   "file": "coeffs/ser_a090_K40_d130.json",
+   "A_pred": "4.01195976327423404675028634423",
+   "prov": {
+    "sha256": "59cc757b6765e5902ab450df136ff9064d66132f91ebf98684fe9f0925b7d4c4",
+    "resid": "1.701e-60",
+    "leading_order_rel_err": [
+     "5.42e-33",
+     "3.58e-32"
+    ]
+   },
+   "instrument": {
+    "borel": {
+     "status": "no supported answer",
+     "n_stable": 24,
+     "answer": null,
+     "supported": [],
+     "rejected": [
+      {
+       "z": "-2.51863837826",
+       "res": "1.00023824746",
+       "bL": -8,
+       "why": "zero of B (matched by a root of B's own Pade numerator)"
+      },
+      {
+       "z": "-2.6857322261+2.27514694669i",
+       "res": "0.845315117335-0.0373087421088i",
+       "bL": -8,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "-2.73446714526",
+       "res": "1.00039032428",
+       "bL": -7,
+       "why": "zero of B (matched by a root of B's own Pade numerator)"
+      },
+      {
+       "z": "-2.81998797682+2.39098661704i",
+       "res": "0.774726376682-0.0541192087999i",
+       "bL": -7,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "-2.94999077033",
+       "res": "1.00058697795",
+       "bL": -6,
+       "why": "zero of B (matched by a root of B's own Pade numerator)"
+      },
+      {
+       "z": "-2.94627456546+2.50560727941i",
+       "res": "0.696946856085-0.0797366596287i",
+       "bL": -6,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "-3.65894620786+3.54812939449i",
+       "res": "-1.82547344177+0.843415067877i",
+       "bL": -6,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "-1.85955285713+5.1160620848i",
+       "res": "0.229404958219+0.0306175188792i",
+       "bL": -6,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "-3.16533236618",
+       "res": "1.00095884621",
+       "bL": -5,
+       "why": "zero of B (matched by a root of B's own Pade numerator)"
+      },
+      {
+       "z": "-3.06693404905+2.61951735761i",
+       "res": "0.621894668586-0.0973921714698i",
+       "bL": -5,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "-3.38058294787",
+       "res": "1.00174838235",
+       "bL": -4,
+       "why": "zero of B (matched by a root of B's own Pade numerator)"
+      },
+      {
+       "z": "-3.18758574966+2.73493677562i",
+       "res": "0.553102733762-0.105976664363i",
+       "bL": -4,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "-3.59587655196",
+       "res": "1.00279241472",
+       "bL": -3,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "-3.3016336484+2.83053324893i",
+       "res": "0.482507190731-0.117592724992i",
+       "bL": -3,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "-3.81111996741",
+       "res": "1.00387145911",
+       "bL": -2,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "-3.41158406573+2.9310372226i",
+       "res": "0.410973472195-0.111538219921i",
+       "bL": -2,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "-4.02641728129",
+       "res": "1.00515627442",
+       "bL": -1,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "-3.51893346361+3.02441350884i",
+       "res": "0.34940785379-0.100474274781i",
+       "bL": -1,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "-4.2419260266",
+       "res": "1.00712702486",
+       "bL": 0,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "-3.62674557292+3.11698880789i",
+       "res": "0.300306917003-0.0872567723102i",
+       "bL": 0,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "-4.45767354466",
+       "res": "1.00977128736",
+       "bL": 1,
+       "why": "residue near a positive integer (zero of B)"
+      },
+      {
+       "z": "-3.7348218926+3.20788945852i",
+       "res": "0.261093193692-0.0761228193396i",
+       "bL": 1,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "-3.84099618151+3.2941194533i",
+       "res": "0.226643087024-0.0638889085811i",
+       "bL": 2,
+       "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+      },
+      {
+       "z": "-4.67262441963",
+       "res": "1.01126217127",
+       "bL": 2,
+       "why": "residue near a positive integer (zero of B)"
+      }
+     ]
+    },
+    "ratio": {
+     "status": "no supported answer",
+     "why": "Richardson 1/A not positive",
+     "orders": {
+      "2": {
+       "A": null,
+       "beta": null
+      },
+      "3": {
+       "A": null,
+       "beta": null
+      }
+     },
+     "S_blind_crude": null
+    },
+    "params": {
+     "DPS": 110,
+     "BL_GRID": [
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2
+     ],
+     "K0": 18,
+     "STAB_ORDER": "0.003",
+     "MIN_ORDER_FRAC": "0.6",
+     "FROISSART_RES": "0.05",
+     "ZERO_MATCH": "0.0001",
+     "POS_TOL_BL": "0.005",
+     "RES_STEP_TOL": "0.3",
+     "MIN_CHAIN": 3,
+     "KMIN_RATIO": 8,
+     "RATIO_AGREE": "0.05",
+     "REAL_IM_TOL": "0.015"
+    }
+   },
+   "borel_status": "no supported answer",
+   "supported_all_signs": [],
+   "real_positive_supported": [],
+   "info_zero_rejection": "no supported negative-real chain in [-3.9, -3.3] (v2 zero rejection not contradicted on real data)",
+   "instrument_suspect": false,
+   "violated": false,
+   "branch": "N1 not violated"
+  }
+ },
+ "N1": {
+  "borel_status": "no supported answer",
+  "supported_all_signs": [],
+  "real_positive_supported": [],
+  "info_zero_rejection": "no supported negative-real chain in [-3.9, -3.3] (v2 zero rejection not contradicted on real data)",
+  "instrument_suspect": false,
+  "violated": false,
+  "branch": "N1 not violated"
+ },
+ "void": [],
+ "overall": "HOLD",
+ "coefficient_files_read": 5
+}

@@ -1,0 +1,90 @@
+{
+ "source": "theory2/PREDICTION2.json spins/9/10/deltas/{1/50,-1/50}; RESULT2.md 3.4",
+ "s_B": 1,
+ "arms": {
+  "Xp": {
+   "delta": "1/50",
+   "A_minus": "3.70440052990069132189502329542",
+   "A_plus": "3.96386361219313178223563859644",
+   "dA": "0.25946308229244",
+   "A_plus_minus_A_minus_check": "5.95e-30",
+   "C_prime": "0.000000328431823289016",
+   "m": {
+    "8": {
+     "q": "0.1254679843",
+     "R_sum_rule_tanh": "0.7770385546",
+     "R_single": "0.8745320157",
+     "R_difference": "1",
+     "J_leading_order": "1.76128e-20",
+     "ds_per_rel_err_in_J": "8.97"
+    },
+    "9": {
+     "q": "0.09679424484",
+     "R_sum_rule_tanh": "0.8234960745",
+     "R_single": "0.9032057552",
+     "R_difference": "1",
+     "J_leading_order": "3.9833e-22",
+     "ds_per_rel_err_in_J": "11.33"
+    },
+    "10": {
+     "q": "0.07467343871",
+     "R_sum_rule_tanh": "0.8610304563",
+     "R_single": "0.9253265613",
+     "R_difference": "1",
+     "J_leading_order": "9.11412e-24",
+     "ds_per_rel_err_in_J": "14.39"
+    },
+    "12": {
+     "q": "0.04444259211",
+     "R_sum_rule_tanh": "0.9148970131",
+     "R_single": "0.9555574079",
+     "R_difference": "1",
+     "J_leading_order": "4.89926e-27",
+     "ds_per_rel_err_in_J": "23.5"
+    }
+   }
+  },
+  "Xm": {
+   "delta": "-1/50",
+   "A_minus": "4.06212297056873802707724157251",
+   "A_plus": "4.32158605286117848741785687352",
+   "dA": "0.25946308229244",
+   "A_plus_minus_A_minus_check": "-4.05e-30",
+   "C_prime": "0.000000241207582459625",
+   "m": {
+    "8": {
+     "q": "0.1254679843",
+     "R_sum_rule_tanh": "0.7770385546",
+     "R_single": "0.8745320157",
+     "R_difference": "1",
+     "J_leading_order": "7.39466e-22",
+     "ds_per_rel_err_in_J": "8.97"
+    },
+    "9": {
+     "q": "0.09679424484",
+     "R_sum_rule_tanh": "0.8234960745",
+     "R_single": "0.9032057552",
+     "R_difference": "1",
+     "J_leading_order": "1.16944e-23",
+     "ds_per_rel_err_in_J": "11.33"
+    },
+    "10": {
+     "q": "0.07467343871",
+     "R_sum_rule_tanh": "0.8610304563",
+     "R_single": "0.9253265613",
+     "R_difference": "1",
+     "J_leading_order": "1.87108e-25",
+     "ds_per_rel_err_in_J": "14.39"
+    },
+    "12": {
+     "q": "0.04444259211",
+     "R_sum_rule_tanh": "0.9148970131",
+     "R_single": "0.9555574079",
+     "R_difference": "1",
+     "J_leading_order": "4.91806e-29",
+     "ds_per_rel_err_in_J": "23.5"
+    }
+   }
+  }
+ }
+}

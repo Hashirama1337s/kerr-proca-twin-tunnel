@@ -1,0 +1,262 @@
+{
+ "note": "Pins of the shipped lab files: sha256 of the lab original (restored bytes for path-patched copies). Where a file is listed in a sealed test's pin file, the pin equals that entry.",
+ "pins": [
+  {
+   "path": "data/theory2/PREDICTION2.json",
+   "sha256": "426e10b27b1520c3f4274b5dd98b213013925a7d4cafa3b9fd656a0e996ec71c",
+   "source": "sealed pin file tl2/tl2_sha256.txt, tl3/tl3_sha256.txt, tl4/tl4_sha256.txt, tl5/tl5_sha256.txt (lab ledger)",
+   "seal_id": "781866276d"
+  },
+  {
+   "path": "data/coeffs/ser_a090_K40_d130.json",
+   "sha256": "59cc757b6765e5902ab450df136ff9064d66132f91ebf98684fe9f0925b7d4c4",
+   "source": "sealed pin file tl1/tl1_sha256.txt, tl2/tl2_sha256.txt, tl5/tl5_sha256.txt (lab ledger)",
+   "seal_id": "27e8ece00c"
+  },
+  {
+   "path": "data/tl1/BAR-TL1.md",
+   "sha256": "46e2cb817729bd1a4730fad5fcc98a0207008502dea4b91d2bb860b9277d7254",
+   "source": "sealed pin file tl1/tl1_sha256.txt (lab ledger)",
+   "seal_id": "27e8ece00c"
+  },
+  {
+   "path": "data/tl1/verdict.json",
+   "sha256": "a35aed3115185c7f43dd7121adfba97028687f31516dc076f8613c914a05ee8c",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl2/BAR-TL2.md",
+   "sha256": "bd3af75c8c1c3aa3b80c2d825d766504d55e046d83b70433b9108c09de016697",
+   "source": "sealed pin file tl2/tl2_sha256.txt (lab ledger)",
+   "seal_id": "781866276d"
+  },
+  {
+   "path": "data/tl2/BAR-TL2a.md",
+   "sha256": "3dc008f1fcc8eae3198f3520255080ee7d26d8dc92502e6995e7330860b320dd",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl2/verdict.json",
+   "sha256": "7c082d716c6eb47817983f0fc78be29184e287a139744dbbc539cc11226810ea",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl2/verdict_tl2a.json",
+   "sha256": "9c5076577c77f420fe4cffe15da100f6616f08653fbba75de9300d2f649a0fef",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl2/coeffs/ser_a090_d1o4_K40.json",
+   "sha256": "91bf27d55c9a36324f0f6cdf39abcff8f2b833b5171a5be63ccad6e07cf9c34c",
+   "source": "sealed pin file tl2/tl2_sha256.txt (lab ledger)",
+   "seal_id": "781866276d"
+  },
+  {
+   "path": "data/tl2/coeffs/ser_a095_d3o20_K40.json",
+   "sha256": "e5d8e5ca4b81d695690e03837cd2c1bc1b95e900f26cece33a4b016dd3febb28",
+   "source": "sealed pin file tl2/tl2_sha256.txt (lab ledger)",
+   "seal_id": "781866276d"
+  },
+  {
+   "path": "data/tl2/coeffs/ref_a090_d1o4_K24_d170.json",
+   "sha256": "4e2a9ac2ca2181ab6a10e23c9d8658dcb42dfd66c20869426c4fa9a06db0b91e",
+   "source": "sealed pin file tl2/tl2_sha256.txt (lab ledger)",
+   "seal_id": "781866276d"
+  },
+  {
+   "path": "data/tl2/coeffs/ref_a095_d3o20_K24_d170.json",
+   "sha256": "d6397e59d6bd5aa076e7ac4c3770b00b693168a1f502bfe82545771b0c4a43e5",
+   "source": "sealed pin file tl2/tl2_sha256.txt (lab ledger)",
+   "seal_id": "781866276d"
+  },
+  {
+   "path": "data/tl3/BAR-TL3.md",
+   "sha256": "ae6a01a858d01534dea88c336a4f8cc1e042b3d81dc8780952ba8386194007f5",
+   "source": "sealed pin file tl3/tl3_sha256.txt (lab ledger)",
+   "seal_id": "0461469ddc"
+  },
+  {
+   "path": "data/tl3/verdict.json",
+   "sha256": "84349e99ab0be27ec55294182ad5282d7df63c26e9d39445b77de774f328e9cc",
+   "source": "sealed pin file tl4/tl4_sha256.txt (lab ledger)",
+   "seal_id": "407ce7554d"
+  },
+  {
+   "path": "data/tl3/runs/Xp.jsonl",
+   "sha256": "187fb44814bfefdf66eec1df56988c5df29a2c3537fa5a25c02b34221ab38c85",
+   "source": "sealed pin file tl4/tl4_sha256.txt, tl5/tl5_sha256.txt (lab ledger)",
+   "seal_id": "407ce7554d"
+  },
+  {
+   "path": "data/tl3/runs/Xm.jsonl",
+   "sha256": "cea9240f6696d1dc9728b90cc2f1c64f188f662c12846921ae4ec0f71a4b6dfc",
+   "source": "sealed pin file tl4/tl4_sha256.txt (lab ledger)",
+   "seal_id": "407ce7554d"
+  },
+  {
+   "path": "data/tl3/runs/Y.jsonl",
+   "sha256": "1e6645f8b69085cfc59c618800a37f17adfb8fa569e3c83ca3e14cead513e28e",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl3/runs/W5.jsonl",
+   "sha256": "feba2d43ab0b9b263d649719a65857c436d5c87cd367a9ac7e24b65b570cb622",
+   "source": "sealed pin file tl5/tl5_sha256.txt (lab ledger)",
+   "seal_id": "41f1f14cf1"
+  },
+  {
+   "path": "data/tl3/runs/W4.jsonl",
+   "sha256": "7980079ae9f876fb83f18afa54de1a6293287067978970597c81ad037af0b450",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl3b/BAR-TL3B.md",
+   "sha256": "be034b2e64156153891afcc4841cb49e41296964c22163408e6f26cd409927ff",
+   "source": "sealed pin file tl3b/tl3b_sha256.txt (lab ledger)",
+   "seal_id": "c4455c8370"
+  },
+  {
+   "path": "data/tl3b/verdict_tl3b.json",
+   "sha256": "7f64e1ed39647ab7b46f8a93c2c25719e0608ae896361086ca88d427f039ed01",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl4/BAR-TL4.md",
+   "sha256": "8dd7a6445e6ff56fa591efa268218495d617bfede4974eb66424d4f8aafde3db",
+   "source": "sealed pin file tl4/tl4_sha256.txt (lab ledger)",
+   "seal_id": "407ce7554d"
+  },
+  {
+   "path": "data/tl4/BAR-TL4a.md",
+   "sha256": "ef6314b6b90c21f7e249e42e5ab2d4b5e76200dd13dc3bb42332acd3f91a29c4",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl4/PREDICTION_TL4.json",
+   "sha256": "a8562503a5180e0fdad15d262165e3ce02aa272260ec38362590f2f76554af4f",
+   "source": "sealed pin file tl4/tl4_sha256.txt (lab ledger)",
+   "seal_id": "407ce7554d"
+  },
+  {
+   "path": "data/tl4/verdict.json",
+   "sha256": "359d42b7233bfe36d1050535c442c732f145e06db5983ace5f9325347b3ee8bf",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl4/verdict_tl4a.json",
+   "sha256": "2505adfe12afb9830b1298b1a61352ac9b2f6ab6b7ed8dee90eb6bb5bf2d42ee",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl4/runs/Xm.jsonl",
+   "sha256": "886c2ac420d156e6a88adccfb872b9ca525352be36a1e932847f450503d05a04",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl4/runs/Xp.jsonl",
+   "sha256": "57bc8efd7e5aab6f5a0d14ad56d2de83245dbc3956ba75260225f00e1956b063",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl2/coeffs/ser_a090_d1o5_K40.json",
+   "sha256": "92c4bc4a7744c187dacdb1b6ea6b3433f0629995a7b85479e3f08b6c7fd0f0ca",
+   "source": "sealed pin file tl5/tl5_sha256.txt (lab ledger)",
+   "seal_id": "41f1f14cf1"
+  },
+  {
+   "path": "data/tl5/BAR-TL5.md",
+   "sha256": "74823e4dcef39d32d5fbe04101e5b49c932375e8eed2a23e6408311e9a383bda",
+   "source": "sealed pin file tl5/tl5_sha256.txt (lab ledger)",
+   "seal_id": "41f1f14cf1"
+  },
+  {
+   "path": "data/tl5/PREDICTION_TL5.json",
+   "sha256": "7c0608fced2e5c26426e7c63b85e83b54c9f2dacdd4efd4584e4d1d4293f211d",
+   "source": "sealed pin file tl5/tl5_sha256.txt (lab ledger)",
+   "seal_id": "41f1f14cf1"
+  },
+  {
+   "path": "data/tl5/verdict.json",
+   "sha256": "508afb2108a3de05359a2e973f2f6a60ffe5b2745140a9385df5c9a243eae336",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl5/coeffs/ser_a090_d1o50_K40.json",
+   "sha256": "32cc7dfab474d18b89aa0f2c621eda5ad78d8cbfd8a5b342cbf2715ff022a653",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl5/coeffs/ser_a090_d1o50_K40.log",
+   "sha256": "89c7b0cb74e9eb4d65d6b00ecba63b96aae875d93d156f0cf6161da055bfafc1",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl5/coeffs/ref_a090_d1o50_K24_d170.json",
+   "sha256": "a7ac1bdd25578b350ee1874c7f7b9292c27ae3ca28b8ccef2f04a9dcd5703b6d",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "data/tl5/coeffs/ref_a090_d1o50_K24_d170.log",
+   "sha256": "834452d6f75a521033734e4c3d34f786abd0f82ae081d50e546968d49ecadcf4",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "scripts/tl2/verdict_tl2.py",
+   "sha256": "dd5eb0bcb385b3ad38dbac62a5767a7c3c9c0cfc61534e70c6a8e23c9796d2ab",
+   "source": "sealed pin file tl2/tl2_sha256.txt (lab ledger)",
+   "seal_id": "781866276d"
+  },
+  {
+   "path": "scripts/tl2/borel_v2.py",
+   "sha256": "f28eabaf2bbcb488152ad8728fa8a0b1056bf2e704af68d2d613c43450670935",
+   "source": "sealed pin file tl2/tl2_sha256.txt (lab ledger)",
+   "seal_id": "781866276d"
+  },
+  {
+   "path": "scripts/tl3/verdict_tl3.py",
+   "sha256": "83ac546d63e4fa611887f34429730412238d83bd491d4fd6066742e32bcd917f",
+   "source": "sealed pin file tl3/tl3_sha256.txt (lab ledger)",
+   "seal_id": "0461469ddc"
+  },
+  {
+   "path": "scripts/tl3/width_fit.py",
+   "sha256": "51659cc604388b232215a22f6967861d1e9dbecf0a1e7c99eaef60ba9156458b",
+   "source": "sealed pin file tl3/tl3_sha256.txt (lab ledger)",
+   "seal_id": "0461469ddc"
+  },
+  {
+   "path": "scripts/tl3b/compare_tl3b.py",
+   "sha256": "1987646a7d197984e8d5f29d5d08331179644dc2dac7f925861e265735284bfd",
+   "source": "sealed pin file tl3b/tl3b_sha256.txt (lab ledger)",
+   "seal_id": "c4455c8370"
+  },
+  {
+   "path": "scripts/tl4/verdict_tl4.py",
+   "sha256": "b3067059ab172f57768ce989c50ab431d17c1f5226676d36a40eeea43047d2e3",
+   "source": "sealed pin file tl4/tl4_sha256.txt (lab ledger)",
+   "seal_id": "407ce7554d"
+  },
+  {
+   "path": "scripts/tl4/verdict_tl4a.py",
+   "sha256": "2c74aa3ad03993775589d5e8e101a83176eee197045ff07d359e590f52a0f55d",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  },
+  {
+   "path": "scripts/tl5/verdict_tl5.py",
+   "sha256": "b40ff05714969b0e626ebf9bc6c1c50f94bbc3aab081c0b9072c80af00e98e08",
+   "source": "sealed pin file tl5/tl5_sha256.txt (lab ledger)",
+   "seal_id": "41f1f14cf1"
+  },
+  {
+   "path": "scripts/tl5/lateral_tl5.py",
+   "sha256": "5a8c5fc8a36f9d8218c5f0146011d5691c991064e07681b6f07ca995899f1962",
+   "source": "sealed pin file tl5/tl5_sha256.txt (lab ledger)",
+   "seal_id": "41f1f14cf1"
+  },
+  {
+   "path": "data/tl3b/blind_tl3b.json",
+   "sha256": "30c885f69e9b87e3f03213fdce969d54ec5c36fbf15e714a4d6443cf8826b890",
+   "source": "sha256 of the lab file at staging (result or record file, not in a pin file)"
+  }
+ ]
+}

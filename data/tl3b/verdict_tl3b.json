@@ -1,0 +1,34 @@
+{
+ "bar": "BAR-TL3B",
+ "points": [
+  {
+   "delta": "-1/50",
+   "m": 12,
+   "status": "AGREE",
+   "rel_im": "1.27e-43",
+   "rel_re": "1.68e-67"
+  },
+  {
+   "delta": "-1/50",
+   "m": 20,
+   "status": "AGREE",
+   "rel_im": "7.14e-44",
+   "rel_re": "1.27e-80"
+  },
+  {
+   "delta": "-1/50",
+   "m": 32,
+   "status": "AGREE",
+   "rel_im": "4.17e-44",
+   "rel_re": "4.22e-81"
+  },
+  {
+   "delta": "1/50",
+   "m": 16,
+   "status": "AGREE",
+   "rel_im": "2.25e-43",
+   "rel_re": "1.09e-71"
+  }
+ ],
+ "overall": "HOLD"
+}

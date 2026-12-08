@@ -1,0 +1,127 @@
+{
+ "bar": "BAR-TL2a",
+ "seal": "c82aeac362",
+ "parent": "781866276d",
+ "sha256_ser_a090_d1o5_K40.json": "92c4bc4a7744c187dacdb1b6ea6b3433f0629995a7b85479e3f08b6c7fd0f0ca",
+ "sha256_ref_a090_d1o5_K24_d170.json": "2b55a0c445483b60f6ceea1fe194f17c1e10d40d5acd29aa039a26aee0b1ee2e",
+ "outcome": "FAILED (no supported answer; no effect on the overall verdict)",
+ "third": {
+  "a": "9/10",
+  "delta": "1/5",
+  "role": "third",
+  "file": "tl2/coeffs/ser_a090_d1o5_K40.json",
+  "A_pred": "1.04749672703607618850537727312",
+  "prov": {
+   "resid": "8.2671e-34",
+   "leading_order_rel_err": [
+    "9.43e-34",
+    "6.33e-33"
+   ],
+   "precision_control_max_rel_dev_k0_24": "2.21e-102",
+   "precision_control_limit": "1.0e-60"
+  },
+  "discrimination_rel_dist": {
+   "A_plus": "2.477",
+   "A_minus_minus_4pi_varpi": "2.477",
+   "one_way_A_over_2": "0.5",
+   "angular_pair_At": "4.744",
+   "inner_zero_pair_A0": "3.666"
+  },
+  "instrument": {
+   "borel": {
+    "status": "no supported answer",
+    "n_stable": 3,
+    "answer": null,
+    "supported": [],
+    "rejected": [
+     {
+      "z": "1.04402187331",
+      "res": "-2.12877132772",
+      "bL": -2,
+      "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+     },
+     {
+      "z": "1.04628637794+0.0807029142301i",
+      "res": "0.966861409996-0.0545311734822i",
+      "bL": -2,
+      "why": "residue near a positive integer (zero of B)"
+     },
+     {
+      "z": "1.04910428509",
+      "res": "-0.741264506297",
+      "bL": 0,
+      "why": "not fixed across bL or residue does not step by 1 (chain shorter than 3)"
+     }
+    ]
+   },
+   "ratio": {
+    "status": "supported answer",
+    "why": null,
+    "orders": {
+     "2": {
+      "A": "1.04700441404",
+      "beta": "-0.555428"
+     },
+     "3": {
+      "A": "1.04772484505",
+      "beta": "-0.467494"
+     }
+    },
+    "S_blind_crude": "4.94844e-7"
+   },
+   "params": {
+    "DPS": 110,
+    "BL_GRID": [
+     -8,
+     -7,
+     -6,
+     -5,
+     -4,
+     -3,
+     -2,
+     -1,
+     0,
+     1,
+     2
+    ],
+    "K0": 18,
+    "STAB_ORDER": "0.003",
+    "MIN_ORDER_FRAC": "0.6",
+    "FROISSART_RES": "0.05",
+    "ZERO_MATCH": "0.0001",
+    "POS_TOL_BL": "0.005",
+    "RES_STEP_TOL": "0.3",
+    "MIN_CHAIN": 3,
+    "KMIN_RATIO": 8,
+    "RATIO_AGREE": "0.05",
+    "REAL_IM_TOL": "0.015"
+   }
+  },
+  "P3_M_raw40": "0.77795337",
+  "P3_M_R2": "0.99882207",
+  "P3_M_R3": "1.0000772",
+  "ratio_A_rel": [
+   "-0.00047",
+   "0.0002178"
+  ],
+  "ratio_beta": [
+   "-0.55543",
+   "-0.46749"
+  ],
+  "P1": false,
+  "P2": false,
+  "P3": true,
+  "branch": "no supported answer",
+  "fail_reading": "no supported answer: the Borel chain found no singularity fixed across bL with residues stepping by 1 (instrument-level: 40 orders or this instrument cannot resolve it; nothing for or against the rule)",
+  "P4_secondary_sign": {
+   "rule": "c_k > 0 for all k >= 32",
+   "holds": true,
+   "exceptions": []
+  },
+  "sign_settles_at_k": 20,
+  "signs_c1_c40": "-+-+-+--+--+-+-+-+-+++++++++++++++++++++",
+  "third_point": "FAILED (no supported answer; no effect on the overall verdict)"
+ },
+ "dose_response": null,
+ "parent_reproduced": true
+}
