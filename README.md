@@ -121,6 +121,12 @@ series side, the sum rule needs more detunings and larger m, where the present r
   question). *Start here:* the horizon-loop argument in paper Section 2. *Ceiling:* a growth criterion for clouds in
   an expanding universe.
 
+## Related projects
+
+- [large-d-gregory-laflamme](https://github.com/Hashirama1337s/large-d-gregory-laflamme): black-hole instability masses from a large-dimension series
+- [certified-page-time](https://github.com/Hashirama1337s/certified-page-time): certified Page evaporation constants of a Schwarzschild black hole
+- All projects: [the Moki & Julio lab map](https://github.com/Hashirama1337s)
+
 ## How to cite
 
 Moki & Julio (2026). The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling
