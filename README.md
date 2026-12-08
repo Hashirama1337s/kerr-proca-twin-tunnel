@@ -134,7 +134,7 @@ series side, the sum rule needs more detunings and larger m, where the present r
 ## How to cite
 
 Moki & Julio (2026). The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling
-exponentials spaced by the Hawking temperature. Version 1.0.1 (adds paper.pdf, CITATION.cff, a redrawn Figure 1 and full reference titles; no claim changed). DOI: [10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124) (all versions; v1.0 is 10.5281/zenodo.24983125).
+exponentials spaced by the Hawking temperature. Version 1.0.1 (adds paper.pdf, CITATION.cff, a redrawn Figure 1 and full reference titles; no claim changed). DOI: [10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124) (all versions; v1.0.1 is 10.5281/zenodo.24983827, v1.0 is 10.5281/zenodo.24983125).
 
 ## License
 
