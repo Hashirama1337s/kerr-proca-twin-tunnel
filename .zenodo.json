@@ -27,6 +27,7 @@
     "pre-registered tests"
   ],
   "related_identifiers": [
+    {"relation": "isSupplementTo", "identifier": "https://github.com/Hashirama1337s/kerr-proca-twin-tunnel/tree/v1.0", "resource_type": "software", "scheme": "url"},
     {"relation": "references", "identifier": "arXiv:hep-th/9702015", "scheme": "arxiv"},
     {"relation": "references", "identifier": "arXiv:0907.3477", "scheme": "arxiv"},
     {"relation": "references", "identifier": "arXiv:1906.11257", "scheme": "arxiv"},
