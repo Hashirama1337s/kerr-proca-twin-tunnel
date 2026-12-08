@@ -20,6 +20,9 @@ removed) and SVGs byte for byte. Disclosed difference from the sealed runs: the 
 re-score; step 0 checks the shipped files against their pins instead. The scorers name their project root; the
 shipped copies carry the placeholder `<LAB>` (PATCHES.md), which `reproduce.py` replaces by its work folder.
 
+`paper.pdf` is typeset from `paper.md` by `python tools/make_pdf.py --katex <dir>/node_modules/katex` (needs
+markdown-it-py, PyYAML, PyMuPDF, Node.js with KaTeX 0.16 and Chrome or Edge); `paper.md` is the reference text.
+
 Not reproduced here: the finite-m solves that produced `data/tl3/runs/*.jsonl` and `data/tl4/runs/*.jsonl`, the
 series coefficients in `data/tl2/coeffs/`, `data/tl5/coeffs/` and `data/coeffs/`, and the blind solver that produced
 `data/tl3b/blind_tl3b.json`. Their outputs are shipped and pinned.

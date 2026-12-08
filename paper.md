@@ -131,11 +131,15 @@ weight -1) within 1.63e-4 of the Hawking value. In the predicted constants, $`A_
 At m = 8 the second exponential is 0.1255 times the first; by m = 48 it is 3.901e-6 times the first, so the small-m points carry the
 twin term.
 
-![Normalised width with and without the twin bracket](figures/twin_tunnel.svg)
+![What is left of log Q after its smooth part, against the weight -1 and +1 twin curves](figures/twin_tunnel.svg)
 
-*Figure 1.* Normalised width Q(m) on both sides of threshold (blue: δ = +1/50, orange: δ = -1/50). Hollow markers:
-Q itself; filled markers: Q divided by the predicted twin bracket $`1 - e^{-m\Delta A}`$. The two differ at small m
-by the second exponential; the square at 1/m = 0 is the fitted limit $`a_0`$ with its spread (at most 2.1e-5) as bars.
+*Figure 1.* Both detunings (blue circles: δ = +1/50, orange squares: δ = -1/50; they lie on top of each other). Left: log Q
+minus its smooth 1/m part, the part taken from the TL3 fit with the twin weight left free (all 15 m, J = 4; this fit
+variant reads s = -0.9992 and -0.9993); solid: the predicted twin term $`\log(1 - e^{-m\Delta A})`$ (weight -1),
+dashed: $`\log(1 + e^{-m\Delta A})`$ (weight +1), dotted: one exponential (weight 0). The left panel shows the size and
+sign of the term; the right panel is the test: the rms residual of the best fit of log Q with the weight fixed at -1, 0
+or +1, each with its own smooth part. Weight -1 leaves 1.8e-7 and 1.6e-7; one exponential leaves 2.5e-4, about
+1.4e3 and 1.6e3 times more, and weight +1 leaves 5.5e-4.
 
 ### 3.3 Blind replica (TL3B)
 
@@ -304,11 +308,11 @@ Section 3.5 needs more detunings and larger m, where the present readout loses s
 - [BHSS] I. Bredberg, T. Hartman, W. Song, A. Strominger, "Black hole superradiance from Kerr/CFT", arXiv:0907.3477, eq. (1.2).
 - [BS] J. D. Bekenstein, M. Schiffer, "The many faces of superradiance", arXiv:gr-qc/9803033.
 - [Dolan] S. R. Dolan, "Instability of the Proca field on Kerr spacetime", arXiv:1806.01604.
-- [DR] T. Damour, R. Ruffini, Phys. Rev. D 14, 332 (1976), doi:10.1103/PhysRevD.14.332. Not opened by us; as reported in [VAD].
+- [DR] T. Damour, R. Ruffini, "Black-hole evaporation in the Klein-Sauter-Heisenberg-Euler formalism", Phys. Rev. D 14, 332 (1976), doi:10.1103/PhysRevD.14.332. Not opened by us; as reported in [VAD].
 - [EGS] F. C. Eperon, B. Ganchev, J. E. Santos, "Weak cosmic censorship conjecture meets its fate", arXiv:1906.11257, eq. (6b).
 - [FKKS] V. P. Frolov, P. Krtouš, D. Kubizňák, J. E. Santos, "Massive vector fields in rotating black-hole spacetimes: separability and quasinormal modes", arXiv:1804.00030.
-- [Hod] S. Hod, arXiv:1609.07146, eq. (52).
-- [KSZ] R. A. Konoplya, Z. Stuchlík, A. Zhidenko, arXiv:2609.10880.
+- [Hod] S. Hod, "Analytic treatment of the system of a Kerr-Newman black hole and a charged massive scalar field", arXiv:1609.07146, eq. (52).
+- [KSZ] R. A. Konoplya, Z. Stuchlík, A. Zhidenko, "WKB approximation for quasi-bound states and trapped modes", arXiv:2609.10880.
 - [Mariño] M. Mariño, "Lectures on non-perturbative effects in large N gauge theories, matrix models and strings", arXiv:1206.6272.
 - [MS] J. Maldacena, A. Strominger, "Universal low-energy dynamics for rotating black holes", arXiv:hep-th/9702015, Sec. 2.9.
 - [VAD] L. Vanzo, G. Acquaviva, R. Di Criscienzo, "Tunnelling methods and Hawking's radiation: achievements and prospects", arXiv:1106.4153, Sec. 2.6.1.

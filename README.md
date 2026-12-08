@@ -6,7 +6,7 @@
 
 Moki & Julio · 2026 · v1.0
 
-**Read** [paper.md](paper.md) · **PDF** with the archived version · **DOI** [10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124)
+**Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **DOI** [10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124)
 
 ## In plain words
 
@@ -25,11 +25,15 @@ the two-tunnel form for the vector cloud at large m, with its absolute constant,
 about five digits, the weight of the second term to about three), plus a series check at A_- and, at one detuning, a
 ratio test consistent with a second singularity at A_+.
 
-![Normalised width with and without the twin bracket](figures/twin_tunnel.svg)
+![What is left of log Q after its smooth part, against the weight -1 and +1 twin curves](figures/twin_tunnel.svg)
 
-*Normalised width Q(m) on both sides of threshold (blue: δ = +1/50, orange: δ = -1/50). Hollow: Q itself; filled: Q
-divided by the predicted twin bracket $`1 - e^{-m\Delta A}`$. The square at 1/m = 0 is the fitted limit $`a_0`$ with
-its spread (at most 2.1e-5) as bars.*
+*Both detunings (blue circles: δ = +1/50, orange squares: δ = -1/50; they lie on top of each other). Left: log Q
+minus its smooth 1/m part, the part taken from the TL3 fit with the twin weight left free (all 15 m, J = 4; this fit
+variant reads s = -0.9992 and -0.9993); solid: the predicted twin term $`\log(1 - e^{-m\Delta A})`$ (weight -1),
+dashed: $`\log(1 + e^{-m\Delta A})`$ (weight +1), dotted: one exponential (weight 0). The left panel shows the size and
+sign of the term; the right panel is the test: the rms residual of the best fit of log Q with the weight fixed at -1, 0
+or +1, each with its own smooth part. Weight -1 leaves 1.8e-7 and 1.6e-7; one exponential leaves 2.5e-4, about
+1.4e3 and 1.6e3 times more, and weight +1 leaves 5.5e-4.*
 
 ## The result
 
