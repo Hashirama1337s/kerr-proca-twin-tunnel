@@ -2,11 +2,11 @@
 
 **For the S = +1 massive-vector (Proca) quasi-bound mode of a Kerr black hole with spin a = 0.9, at large azimuthal number m near the superradiant threshold, the width is the difference of two tunnelling exponentials with the same constant and opposite sign, whose actions are predicted to differ by exactly the horizon Boltzmann exponent |ω - mΩ_H|/T_H (measured: within 1.63e-4), predicted uniformly on both sides of threshold and tested at δ = ±1/50 (mΔA ≥ 2.07; the linear crossover was not sampled). We measured this at finite m (high precision, not certified), replicated it with a blind second solver, and converted it to the physical growth and decay rate.**
 
-![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
+[![DOI 10.5281/zenodo.24983124](brand/doi.svg)](https://doi.org/10.5281/zenodo.24983124) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · v1.0
 
-**Read** [paper.md](paper.md) · **PDF** with the archived version · **DOI** DOI: pending
+**Read** [paper.md](paper.md) · **PDF** with the archived version · **DOI** [10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124)
 
 ## In plain words
 
@@ -124,7 +124,7 @@ series side, the sum rule needs more detunings and larger m, where the present r
 ## How to cite
 
 Moki & Julio (2026). The twin tunnel: the width of a Proca cloud on Kerr is a difference of two tunnelling
-exponentials spaced by the Hawking temperature. Version 1.0. DOI: pending.
+exponentials spaced by the Hawking temperature. Version 1.0. DOI: [10.5281/zenodo.24983124](https://doi.org/10.5281/zenodo.24983124) (all versions; v1.0 is 10.5281/zenodo.24983125).
 
 ## License
 
