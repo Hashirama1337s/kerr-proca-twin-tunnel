@@ -382,6 +382,20 @@ def split_front(md):
         k += 1
     if k < len(rest) and re.fullmatch(r"\s*(\*\*)?Moki & Julio(\*\*)?\s*", rest[k]):
         rest = rest[k + 1:]
+    # a bold one-paragraph lede directly under the title becomes the page-1 abstract (printed once, not twice),
+    # and a plain "Moki & Julio · year · version" line after it is dropped (page 1 already carries it)
+    lede = None
+    k = 0
+    while k < len(rest) and not rest[k].strip():
+        k += 1
+    if k < len(rest) and re.fullmatch(r"\*\*.+\*\*\s*", rest[k]):
+        lede = rest[k].strip()[2:-2].strip()
+        rest = rest[k + 1:]
+        k = 0
+        while k < len(rest) and not rest[k].strip():
+            k += 1
+        if k < len(rest) and rest[k].startswith("Moki & Julio ·"):
+            rest = rest[k + 1:]
     body = "\n".join(rest)
     # the paper's own abstract moves to page 1, word for word
     abstract = None
@@ -389,7 +403,7 @@ def split_front(md):
     if m:
         abstract = re.sub(r"\n\s*(---|\*\*\*|___)\s*\n*\Z", "\n", m.group(1).rstrip() + "\n").strip()
         body = body[:m.start()] + body[m.end():]
-    return title, body, abstract
+    return title, body, abstract or lede
 
 
 # ---------------------------------------------------------------- PDF
