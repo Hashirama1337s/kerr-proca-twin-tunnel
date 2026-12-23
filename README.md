@@ -1,6 +1,7 @@
 # The twin tunnel: how fast a dark-photon cloud leaks into a spinning black hole
 
-**A cloud of dark photons around a spinning black hole leaks through two tunnels, not one: the second, one extra lap around the horizon, is predicted to be weaker by exactly the black hole's Hawking-temperature factor and to subtract from the first. Sealed before computing and measured at spin 0.9 on both sides of the threshold where the cloud flips from leaking to growing (high precision, not certified), the second tunnel's weight came out at -1 and the gap matched the Hawking value to 0.02%; a blind second solver agrees.**
+**A cloud of dark photons around a spinning black hole leaks through two tunnels, not one. The second is weaker by the hole's Hawking-temperature factor, and it subtracts from the first. Measured at one spin to high precision, not proved: the gap matches the Hawking value to 0.02%.**
+![The twin tunnel: A dark-photon cloud leaks into a black hole, minus a weaker tunnel back. 0.02% match, to the hole's Hawking factor, at spin 0.9.](brand/header.svg)
 
 [![DOI 10.5281/zenodo.24983124](brand/doi.svg)](https://doi.org/10.5281/zenodo.24983124) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
@@ -61,6 +62,8 @@ or +1, each with its own smooth part. Weight -1 leaves 1.8e-7 and 1.6e-7; one ex
 1.4e3 and 1.6e3 times more, and weight +1 leaves 5.5e-4.*
 
 ## The result
+
+**In one paragraph.** A cloud of dark photons around a spinning black hole leaks through two tunnels, not one: the second, one extra lap around the horizon, is predicted to be weaker by exactly the black hole's Hawking-temperature factor and to subtract from the first. Sealed before computing and measured at spin 0.9 on both sides of the threshold where the cloud flips from leaking to growing (high precision, not certified), the second tunnel's weight came out at -1 and the gap matched the Hawking value to 0.02%; a blind second solver agrees.
 
 At fixed real frequency $`\omega = m\Omega_H(1+\delta)`$ the mass ratio $`g = \mu/m`$ of the ingoing mode is complex, and
 
