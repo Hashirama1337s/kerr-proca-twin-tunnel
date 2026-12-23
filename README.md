@@ -1,6 +1,7 @@
 # The twin tunnel: how fast a dark-photon cloud leaks into a spinning black hole
 
 **A cloud of dark photons around a spinning black hole leaks through two tunnels, not one. The second is weaker by the hole's Hawking-temperature factor, and it subtracts from the first. Measured at one spin to high precision, not proved: the gap matches the Hawking value to 0.02%.**
+
 ![The twin tunnel: A dark-photon cloud leaks into a black hole, minus a weaker tunnel back. 0.02% match, to the hole's Hawking factor, at spin 0.9.](brand/header.svg)
 
 [![DOI 10.5281/zenodo.24983124](brand/doi.svg)](https://doi.org/10.5281/zenodo.24983124) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
