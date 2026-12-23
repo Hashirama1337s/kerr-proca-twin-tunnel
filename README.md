@@ -42,7 +42,7 @@ physical growth and decay rate. The misses stay on the record: the test exactly 
 answer, a third series point gave no answer, and one test was voided by a bug in our own scoring script, then redone.
 It is one spin and two tested points, not a proof.
 
-**Why it matters.** Clouds like this are one of the ways astronomers hunt for new light particles: a cloud that grows
+**Why it matters.** Clouds like this are one of the ways astronomers search for new light particles: a cloud that grows
 spins a black hole down and hums in gravitational waves. Those searches need the growth rate right through the
 threshold, and here it comes as one closed formula with a thermal fingerprint you can read off the horizon.
 
@@ -101,7 +101,7 @@ TL3 fits are conditional: s and a0 are fitted with A_± fixed at the prediction 
 - An erratum to our own theory notes: a slope printed "at threshold" (1.2818766) is the secant between δ = ±1/50; the
   physical rate uses the local slope (paper, Section 3.4).
 - Method: the derivation, the solvers, the sealed tests and the referee rounds were done by the authors with AI
-  assistance, checked by hostile internal referee rounds and one blind second implementation; not yet reviewed by a
+  assistance, checked by strict internal referee rounds and one blind second implementation; not yet reviewed by a
   human expert.
 
 ## Scorecard
@@ -128,7 +128,7 @@ Proca field with the mass growing in proportion to m, the WKB-action form, the s
 tunnelling exponential for heavy scalar clouds on the growing side; Arvanitaki-Dubovsky and Hod added the linear
 prefactor. Full citations and locators are in [paper.md](paper.md), Section 5, and [CITED-WORKS.tsv](CITED-WORKS.tsv).
 
-## How we would attack the next level
+## How we would take the next step
 
 The next question is whether the picture holds beyond one mode: the other polarisations (S = -1, 0) and the scalar,
 where the weight -1 is expected on horizon grounds but the constant should change. It reuses the series and Borel

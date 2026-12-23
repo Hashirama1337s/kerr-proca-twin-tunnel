@@ -269,10 +269,10 @@ New, as far as our dated search found (arXiv, Zenodo and web, 2026-12-08):
 - **Uniformity.** Tested at δ = ±1/50 only, where $`m\Delta A \ge 2.07`$; the linear crossover near threshold was not
   sampled, and the exact-threshold test (TL1) failed.
 - **Method.** The derivation, the solvers, the sealed tests and the referee rounds were done by the authors with AI
-  assistance; results were checked by hostile internal referee rounds and one blind second implementation, and are
+  assistance; results were checked by strict internal referee rounds and one blind second implementation, and are
   not yet reviewed by a human expert.
 
-## 7. How we would attack the next level
+## 7. How we would take the next step
 
 The next open question is whether the picture holds beyond the one mode: other polarisations (S = -1, 0) and the
 scalar, where s = -1 is expected on horizon grounds but the constant should change. The engine it reuses: the TL2
