@@ -158,6 +158,7 @@ series side, the sum rule needs more detunings and larger m, where the present r
 
 ## Related projects
 
+- [schrodinger-newton-ripples-unstable](https://github.com/Hashirama1337s/schrodinger-newton-ripples-unstable): a blob held by its own gravity is unstable as soon as it has ripples
 - [large-d-gregory-laflamme](https://github.com/Hashirama1337s/large-d-gregory-laflamme): black-hole instability masses from a large-dimension series
 - [certified-page-time](https://github.com/Hashirama1337s/certified-page-time): certified Page evaporation constants of a Schwarzschild black hole
 - All projects: [the Moki & Julio lab map](https://github.com/Hashirama1337s)
